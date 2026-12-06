@@ -1,0 +1,5 @@
+run,run_id,sha,evento,resultado,commit_at,deployed_at,lead_min
+#1,46090011749,f5ffb92,push main,success,2026-11-28T00:50:19Z,2026-11-28T00:51:18Z,0.98
+#2,46090162869,98e9175,pull_request,failure,2026-11-28T00:51:54Z,2026-11-28T00:52:42Z,0.8
+#3,46092949360,9e7f6dc,pull_request,success,2026-11-28T01:24:19Z,2026-11-28T01:25:03Z,0.73
+#4,46093011781,344be42,push main (merge),success,2026-11-28T01:25:10Z,2026-11-28T01:27:14Z,2.07
