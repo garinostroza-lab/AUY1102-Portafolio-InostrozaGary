@@ -28,6 +28,10 @@ Este repositorio reúne las cinco prácticas del semestre, cada una contada como
 - Commits chicos y con mensaje claro, en formato `tipo: descripción`.
 - Versión final `v1.0.0` con su Release.
 
-## Sobre las ilustraciones
+## Uso de inteligencia artificial
 
-Los cómics están armados con un script propio (`generar_comics.py`) que dibuja las viñetas y pega dentro las capturas reales de cada práctica. Para los textos usé asistencia de IA y después los ajusté con mis palabras; las capturas y los datos son de mi trabajo en el repositorio.
+Para que quede claro qué hice yo y qué no:
+
+- **Textos**: los borradores de los cómics y de este README los armé con asistencia de IA y después los reescribí con mis palabras.
+- **Ilustraciones**: las viñetas las dibuja un script propio (`generar_comics.py`), que arma los marcos y los globos de texto y pega dentro las capturas de mi trabajo. No hay imágenes generadas por IA.
+- **Evidencias y datos**: todas las capturas, los repositorios y los números de las métricas DORA salen de mi trabajo real en el laboratorio. Ninguna fue inventada ni editada.
